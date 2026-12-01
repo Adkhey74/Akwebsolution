@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "AKWebSolution — Création de sites web sur mesure";
+export const alt = "AKWebsolutions — Création de sites web sur mesure";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -55,7 +55,7 @@ export default function OgImage() {
               letterSpacing: "-1px",
             }}
           >
-            AKWebSolution
+            AKWebsolutions
           </span>
         </div>
 

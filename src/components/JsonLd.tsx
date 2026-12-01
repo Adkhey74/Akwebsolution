@@ -26,8 +26,8 @@ export function JsonLd({ locale }: { locale: Locale }) {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "@id": "https://akwebsolutions.fr/#organization",
-    name: "AKWebSolution",
-    alternateName: "AK Web Solutions",
+    name: "AKWebsolutions",
+    alternateName: ["AKWebSolution", "AK Web Solutions"],
     url: "https://akwebsolutions.fr",
     logo: "https://akwebsolutions.fr/images/logo3.png",
     image: "https://akwebsolutions.fr/opengraph-image",
@@ -145,11 +145,11 @@ export function JsonLd({ locale }: { locale: Locale }) {
     "@type": "WebSite",
     "@id": `${home}#website`,
     url: home,
-    name: "AKWebSolution",
+    name: "AKWebsolutions",
     description:
       locale === "en"
-        ? "Bespoke website design — AKWebSolution"
-        : "Création de sites web sur mesure — AKWebSolution",
+        ? "Bespoke website design — AKWebsolutions"
+        : "Création de sites web sur mesure — AKWebsolutions",
     publisher: {
       "@id": `${BASE_URL}/#organization`,
     },

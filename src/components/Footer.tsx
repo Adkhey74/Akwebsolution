@@ -211,7 +211,7 @@ export function Footer() {
           transition={{ duration: 0.4, delay: 0.1 }}
         >
           <p className="text-[0.75rem] text-[var(--muted)]">
-            © {year} AKWebSolution. {t("footer.rights")}
+            © {year} AKWebsolutions. {t("footer.rights")}
           </p>
 
           {/* Liens légaux */}

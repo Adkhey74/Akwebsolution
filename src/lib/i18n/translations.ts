@@ -34,13 +34,14 @@ export const translations = {
     // ── Hero ────────────────────────────────────────────────────────────
     hero: {
       badge: "Développeur web freelance à Annecy",
-      title1: "Des sites web",
-      titleAccent: "élégants",
-      title2: "qui vous ressemblent",
+      title1: "Création de",
+      titleAccent: "sites internet",
+      title2: "à Annecy",
+      slogan: "Des sites web élégants qui vous ressemblent",
       subtitle:
-        "Développeur web freelance à Annecy. Sites rapides, clairs et adaptés à votre activité — une présence en ligne professionnelle, à votre image, en Haute-Savoie et partout en France.",
-      ctaPrimary: "Démarrer mon projet",
-      ctaSecondary: "Voir mes services",
+        "Un site internet sur mesure, rapide et clair, adapté à votre activité. Je suis développeur web freelance à Annecy et je travaille en Haute-Savoie et partout en France.",
+      ctaPrimary: "Demander un devis gratuit",
+      ctaSecondary: "Voir les tarifs",
       trust: ["Tarifs transparents", "Sans engagement", "Livraison rapide"],
       statExperience: "ans d'expérience",
       statClients: "Clients satisfaits",
@@ -50,10 +51,10 @@ export const translations = {
     // ── Services ────────────────────────────────────────────────────────
     services: {
       eyebrow: "Prestations",
-      title1: "Tout ce qu'il faut pour",
+      title1: "Un site web sur mesure pour",
       titleAccent: "réussir en ligne",
       intro:
-        "Chaque prestation est pensée pour votre projet, de la conception jusqu'à la mise en ligne.",
+        "Chaque prestation est pensée pour votre projet, de la conception de votre site internet jusqu'à sa mise en ligne.",
       showcaseTitle: "Sites vitrines",
       showcaseDesc:
         "Présentez votre activité avec un site clair, moderne et responsive, conçu pour convertir vos visiteurs en clients.",
@@ -126,25 +127,25 @@ export const translations = {
         ],
       },
       kabuki: {
-        category: "Site vitrine",
-        client: "Kabuki — Restaurant japonais",
+        category: "Site de démonstration",
+        client: "Kabuki — démonstration, restaurant japonais",
         sector: "Restauration",
         summary:
-          "Site vitrine pour un restaurant japonais : une carte appétissante, les incontournables mis en avant et la réservation en ligne, le tout dans une ambiance élégante et responsive.",
-        tags: ["Restaurant", "Site vitrine", "Réservation"],
+          "Site de démonstration pour un restaurant japonais : une carte appétissante, les incontournables mis en avant et un formulaire de réservation factice, dans une ambiance élégante et responsive.",
+        tags: ["Démonstration", "Restaurant", "Menu"],
         challenge:
-          "Le restaurant n'avait pas de présence en ligne à la hauteur de sa cuisine. Il fallait un site qui donne envie dès la première seconde, présente clairement le menu, mette en avant les plats signatures et permette de réserver sans friction — accessible aussi bien sur mobile qu'en salle.",
+          "Kabuki est une démonstration, pas un site livré à un restaurant. L'exercice : un site qui donne envie dès la première seconde, présente clairement la carte et met en avant les plats signatures, sur mobile comme sur ordinateur.",
         solution: [
-          "Design sur mesure, sombre et raffiné, qui reflète l'ambiance du restaurant.",
+          "Design sur mesure, sombre et raffiné, dans l'esprit d'un restaurant japonais.",
           "Page menu structurée et lisible, avec les incontournables mis en avant.",
-          "Réservation en ligne intégrée directement dans le parcours.",
+          "Formulaire de réservation de démonstration : aucune réservation n'est enregistrée.",
           "100 % responsive — pensé mobile d'abord, car la majorité des recherches restaurant se font sur téléphone.",
-          "Bases SEO local pour être trouvé sur « restaurant japonais » dans sa zone.",
+          "Allergènes et noms japonais affichés plat par plat.",
         ],
         results: [
-          "Une vitrine en ligne professionnelle, à l'image de la cuisine.",
-          "Réservation en ligne disponible 24h/24.",
-          "Site rapide, visible sur Google dès le lancement.",
+          "Un exemple concret de ce qu'un restaurant peut avoir.",
+          "Une carte complète, filtrable par catégorie.",
+          "Une démonstration consultable en ligne, signalée comme telle.",
         ],
       },
       herntaxi: {
@@ -228,11 +229,11 @@ export const translations = {
       eyebrow: "Qui suis-je",
       title1: "Un développeur",
       titleAccent: "à votre écoute",
-      body: "développeur web freelance basé en France. J'accompagne les indépendants et petites entreprises qui veulent une présence en ligne claire, professionnelle et efficace — du sur mesure, du début à la fin.",
+      body: "développeur web freelance basé à Annecy. J'accompagne les indépendants et petites entreprises qui veulent une présence en ligne claire, professionnelle et efficace — du sur mesure, du début à la fin.",
       bodyIntro: "Je m'appelle",
-      credentials: ["Basé en France", "Next.js · React", "Réponse sous 24 h"],
+      credentials: ["Basé à Annecy", "Next.js · React", "Réponse sous 24 h"],
       more: "En savoir plus sur moi",
-      photoAlt: "Adil — Créateur AKWebSolution",
+      photoAlt: "Adil — Créateur AKWebsolutions",
     },
 
     // ── Contact ─────────────────────────────────────────────────────────
@@ -316,7 +317,7 @@ export const translations = {
       rights: "Tous droits réservés.",
       legal: "Mentions légales",
       privacy: "Confidentialité",
-      credit: "Conçu & développé par AKWebSolution",
+      credit: "Conçu & développé par AKWebsolutions",
       location: "Annecy · Haute-Savoie · France",
       footerNav: "Navigation footer",
     },
@@ -430,7 +431,7 @@ export const translations = {
         "Au-delà, sans engagement : la location continue au mois le mois, résiliable avec un mois de préavis.",
       rentalOwnershipTitle: "Propriété du site",
       rentalOwnership:
-        "En location, le site reste la propriété d'AKWebSolution : la mensualité couvre son usage, son hébergement et son suivi.",
+        "En location, le site reste la propriété d'AKWebsolutions : la mensualité couvre son usage, son hébergement et son suivi.",
       rentalBuyoutPrefix: "À partir du {n}ᵉ mois, vous pouvez en devenir propriétaire pour",
       chooseRental: "Choisir la location",
     },
@@ -559,7 +560,7 @@ export const translations = {
     aboutPage: {
       eyebrow: "À propos",
       role: "Créateur",
-      roleSub: "AKWebSolution · Développeur freelance",
+      roleSub: "AKWebsolutions · Développeur freelance",
       title1: "Je crée des sites qui",
       titleAccent: "travaillent pour vous",
       p1Intro: "Je m'appelle",
@@ -632,13 +633,14 @@ export const translations = {
 
     hero: {
       badge: "Freelance web developer in Annecy",
-      title1: "Websites that are",
-      titleAccent: "elegant",
-      title2: "and truly yours",
+      title1: "Bespoke",
+      titleAccent: "website design",
+      title2: "in Annecy, France",
+      slogan: "Elegant websites that are truly yours",
       subtitle:
-        "Freelance web developer based in Annecy, France. Fast, clear websites built around your business — a professional online presence that looks like you, in Haute-Savoie and across France.",
-      ctaPrimary: "Start my project",
-      ctaSecondary: "See my services",
+        "A fast, clear website built around your business. I'm a freelance web developer based in Annecy, working in Haute-Savoie and across France.",
+      ctaPrimary: "Get a free quote",
+      ctaSecondary: "See pricing",
       trust: ["Transparent pricing", "No commitment", "Fast delivery"],
       statExperience: "years of experience",
       statClients: "Happy clients",
@@ -647,10 +649,10 @@ export const translations = {
 
     services: {
       eyebrow: "Services",
-      title1: "Everything you need to",
+      title1: "A bespoke website to",
       titleAccent: "succeed online",
       intro:
-        "Every service is tailored to your project, from the first sketch through to going live.",
+        "Every service is tailored to your project, from designing your website through to going live.",
       showcaseTitle: "Business websites",
       showcaseDesc:
         "Present your business with a clear, modern and responsive site, designed to turn visitors into clients.",
@@ -716,25 +718,25 @@ export const translations = {
         ],
       },
       kabuki: {
-        category: "Business website",
-        client: "Kabuki — Japanese restaurant",
+        category: "Demo website",
+        client: "Kabuki — demo, Japanese restaurant",
         sector: "Restaurants",
         summary:
-          "A website for a Japanese restaurant: an appetising menu, signature dishes brought to the front, and online booking — all in an elegant, fully responsive setting.",
-        tags: ["Restaurant", "Business site", "Booking"],
+          "A demo website for a Japanese restaurant: an appetising menu, signature dishes brought to the front and a mock booking form, in an elegant, fully responsive setting.",
+        tags: ["Demo", "Restaurant", "Menu"],
         challenge:
-          "The restaurant had no online presence worthy of its cooking. It needed a site that makes you hungry within a second, lays the menu out clearly, highlights the signature dishes and lets people book without friction — usable on a phone as much as in the dining room.",
+          "Kabuki is a demo, not a site delivered to a restaurant. The exercise: a site that makes you hungry within a second, lays the menu out clearly and highlights the signature dishes, on a phone as well as on a computer.",
         solution: [
-          "Bespoke design, dark and refined, reflecting the atmosphere of the restaurant.",
+          "Bespoke design, dark and refined, in the spirit of a Japanese restaurant.",
           "A structured, readable menu page with the signature dishes brought forward.",
-          "Online booking built directly into the journey.",
+          "A demo booking form: no booking is recorded.",
           "Fully responsive — mobile first, since most restaurant searches happen on a phone.",
-          "Local SEO foundations to be found for “Japanese restaurant” in the area.",
+          "Allergens and Japanese names shown dish by dish.",
         ],
         results: [
-          "A professional online presence, in the image of the cooking.",
-          "Online booking available 24/7.",
-          "A fast site, visible on Google from launch.",
+          "A concrete example of what a restaurant can have.",
+          "A full menu, filterable by category.",
+          "A demo available online, labelled as such.",
         ],
       },
       herntaxi: {
@@ -813,11 +815,11 @@ export const translations = {
       eyebrow: "About me",
       title1: "A developer who",
       titleAccent: "actually listens",
-      body: "a freelance web developer based in France. I work with independents and small businesses who want a clear, professional and effective online presence — bespoke, from start to finish.",
+      body: "a freelance web developer based in Annecy, France. I work with independents and small businesses who want a clear, professional and effective online presence — bespoke, from start to finish.",
       bodyIntro: "My name is",
-      credentials: ["Based in France", "Next.js · React", "Reply within 24h"],
+      credentials: ["Based in Annecy", "Next.js · React", "Reply within 24h"],
       more: "More about me",
-      photoAlt: "Adil — founder of AKWebSolution",
+      photoAlt: "Adil — founder of AKWebsolutions",
     },
 
     contact: {
@@ -894,7 +896,7 @@ export const translations = {
       rights: "All rights reserved.",
       legal: "Legal notice",
       privacy: "Privacy",
-      credit: "Designed & built by AKWebSolution",
+      credit: "Designed & built by AKWebsolutions",
       location: "Annecy · Haute-Savoie · France",
       footerNav: "Footer navigation",
     },
@@ -995,7 +997,7 @@ export const translations = {
         "After that, no commitment: the rental carries on month to month, cancellable with one month's notice.",
       rentalOwnershipTitle: "Site ownership",
       rentalOwnership:
-        "While renting, the site remains the property of AKWebSolution: the monthly fee covers its use, hosting and upkeep.",
+        "While renting, the site remains the property of AKWebsolutions: the monthly fee covers its use, hosting and upkeep.",
       rentalBuyoutPrefix: "From month {n} onwards, you can become its owner for",
       chooseRental: "Choose renting",
     },
@@ -1097,7 +1099,7 @@ export const translations = {
     aboutPage: {
       eyebrow: "About",
       role: "Founder",
-      roleSub: "AKWebSolution · Freelance developer",
+      roleSub: "AKWebsolutions · Freelance developer",
       title1: "I build websites that",
       titleAccent: "work for you",
       p1Intro: "My name is",

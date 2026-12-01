@@ -47,7 +47,7 @@ const BentoCard = ({
     key={name}
     className={cn(
       "group relative col-span-3 flex flex-col justify-between overflow-hidden rounded-2xl",
-      // Dark monochrome (palette AKWebSolution — pas de classe .dark, on cible :root)
+      // Dark monochrome (palette AKWebsolutions — pas de classe .dark, on cible :root)
       "transform-gpu bg-(--surface) [border:1px_solid_var(--border)] [box-shadow:0_-20px_80px_-20px_#ffffff14_inset] transition-colors hover:border-(--border-hover)",
       className
     )}

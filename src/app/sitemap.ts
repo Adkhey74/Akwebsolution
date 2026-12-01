@@ -59,6 +59,12 @@ const TOUCHED_2026_08_17 = new Date("2026-08-17T00:00:00Z");
  */
 const TOUCHED_2026_08_18 = new Date("2026-08-18T00:00:00Z");
 
+/**
+ * 01/12/2026 : H1, textes et titre de l'accueil réécrits pour « création de
+ * site internet à Annecy », et renvoi vers l'accueil ajouté sur la page artisan.
+ */
+const TOUCHED_2026_12_01 = new Date("2026-12-01T00:00:00Z");
+
 type Entry = {
   /** Chemin en forme racine — le préfixe de langue est ajouté ici. */
   path: string;
@@ -107,7 +113,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     : STATIC_LAST_MODIFIED;
 
   const entries: Entry[] = [
-    { path: "/", lastModified: TOUCHED_2026_08_17, changeFrequency: "monthly", priority: 1 },
+    { path: "/", lastModified: TOUCHED_2026_12_01, changeFrequency: "monthly", priority: 1 },
     {
       path: "/offres",
       lastModified: TOUCHED_2026_08_18,
@@ -116,13 +122,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       path: "/projets",
-      lastModified: TOUCHED_2026_07_31,
+      lastModified: TOUCHED_2026_12_01,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     ...projects.map<Entry>((p) => ({
       path: `/projets/${p.slug}`,
-      lastModified: TOUCHED_2026_07_31,
+      // Kabuki : étude de cas réécrite en démonstration le 01/12.
+      lastModified: p.slug === "kabuki" ? TOUCHED_2026_12_01 : TOUCHED_2026_07_31,
       changeFrequency: "monthly",
       priority: 0.8,
     })),
@@ -155,7 +162,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       path: "/site-web-artisan-annecy",
-      lastModified: TOUCHED_2026_08_18,
+      lastModified: TOUCHED_2026_12_01,
       changeFrequency: "monthly",
       priority: 0.8,
     },

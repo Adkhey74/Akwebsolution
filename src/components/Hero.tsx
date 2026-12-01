@@ -44,8 +44,9 @@ export function Hero() {
     /* `dark` dans les deux thèmes : sur une vidéo, un texte foncé ne se lit pas
        et un voile clair la délaverait. La classe re-déclare les variables du
        thème sombre pour toute la section (et le bandeau fait de même tant
-       qu'il est transparent, cf. Header). */
-    <section className="dark hero-video relative flex h-[calc(100vh+5.25rem)] min-h-[calc(100dvh+5.25rem)] flex-col overflow-hidden bg-[var(--background)] pt-32 -mt-[5.25rem] md:h-[calc(100vh+6rem)] md:min-h-[calc(100dvh+6rem)] md:-mt-24 md:pt-40">
+       qu'il est transparent, cf. Header). Hauteur MINIMALE et non fixe : sur un petit
+       écran, un hero figé coupait le bas et glissait le titre sous le bandeau. */
+    <section className="dark hero-video relative flex min-h-[calc(100dvh+5.25rem)] flex-col overflow-hidden bg-[var(--background)] pt-44 pb-6 -mt-[5.25rem] md:min-h-[calc(100dvh+6rem)] md:-mt-24 md:pt-50">
 
       {/* Fond : la vidéo et son voile sont dans <HeroVideo />,
           en fin de section. L'ancien fond CSS animé (`HeroBackground`, toujours
@@ -92,13 +93,7 @@ export function Hero() {
             la barre d'adresse mobile ne fait pas sauter la taille. */}
         <h1 className="max-w-5xl text-[length:clamp(2rem,min(7vw,7.5svh),5rem)] font-normal leading-[1.02] tracking-[-0.02em] text-[var(--foreground)]">
           <span className="block overflow-hidden pb-[0.08em]">
-            <motion.span
-              className="block"
-              initial={{ y: "105%" }}
-              animate={animate}
-              variants={{ hidden: { y: "105%" }, visible: { y: "0%" } }}
-              transition={{ duration: 0.7, delay: 0.1, ease: [0.76, 0, 0.24, 1] }}
-            >
+            <span className="hero-rise block">
               {t("hero.title1")}{" "}
               <span className="relative font-display font-semibold italic">
                 <AuroraText colors={AURORA} speed={1.2}>{t("hero.titleAccent")}</AuroraText>
@@ -110,20 +105,20 @@ export function Hero() {
                   className="absolute -bottom-1 left-0 h-[2px] w-full origin-left bg-[var(--accent)]"
                 />
               </span>
-            </motion.span>
-          </span>
+            </span>
+          </span>{" "}
           <span className="block overflow-hidden pb-[0.08em]">
-            <motion.span
-              className="block"
-              initial={{ y: "105%" }}
-              animate={animate}
-              variants={{ hidden: { y: "105%" }, visible: { y: "0%" } }}
-              transition={{ duration: 0.7, delay: 0.22, ease: [0.76, 0, 0.24, 1] }}
-            >
+            <span className="hero-rise block [animation-delay:0.22s]">
               {t("hero.title2")}
-            </motion.span>
+            </span>
           </span>
         </h1>
+
+        {/* Slogan : l'ancien H1. Le H1 porte désormais la requête visée. Les
+            deux s'affichent sans JavaScript (entrée en CSS, cf. globals.css). */}
+        <p className="hero-rise mt-4 text-balance font-display text-[1.125rem] italic leading-snug text-[var(--foreground)] [animation-delay:0.3s] [text-shadow:0_1px_12px_rgb(0_0_0/0.45)] sm:text-[1.375rem]">
+          {t("hero.slogan")}
+        </p>
 
         {/* Sous-titre */}
         <motion.p
@@ -131,7 +126,7 @@ export function Hero() {
           animate={animate}
           variants={{ hidden: { opacity: 0, y: 12 }, visible: { opacity: 1, y: 0 } }}
           transition={{ duration: 0.6, delay: 0.5, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="mt-6 max-w-[40rem] text-center text-[0.9375rem] leading-[1.6] text-[var(--muted)] [text-shadow:0_1px_12px_rgb(0_0_0/0.45)] md:text-[1.0625rem]"
+          className="mt-6 max-w-[40rem] text-balance text-center text-[0.9375rem] leading-[1.6] text-[var(--muted)] [text-shadow:0_1px_12px_rgb(0_0_0/0.45)] md:text-[1.0625rem]"
         >
           {t("hero.subtitle")}
         </motion.p>
@@ -144,7 +139,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.72, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-4"
         >
-          <Link href={lp("/offres")} aria-label={t("hero.ctaPrimary")} className="w-full sm:w-auto">
+          <Link href={lp("/contact")} aria-label={t("hero.ctaPrimary")} className="w-full sm:w-auto">
             <ShimmerButton
               background="var(--accent)"
               shimmerColor="rgba(255,255,255,0.85)"
@@ -157,7 +152,7 @@ export function Hero() {
           </Link>
           <motion.div className="w-full sm:w-auto" whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
             <Link
-              href={lp("/#services")}
+              href={lp("/offres")}
               className="inline-flex w-full items-center justify-center rounded-full border border-[var(--border-hover)] px-6 py-3 text-[0.875rem] font-medium text-[var(--foreground)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[var(--accent)]/70 hover:bg-[var(--accent)]/10 hover:shadow-[0_8px_28px_-14px_var(--accent)] max-md:backdrop-blur-none sm:w-auto sm:px-10 sm:py-4 sm:text-[0.9375rem]"
             >
               {t("hero.ctaSecondary")}

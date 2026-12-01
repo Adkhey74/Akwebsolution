@@ -248,7 +248,8 @@ function Content() {
         24 h. Chaque projet démarre par un échange gratuit pour cadrer votre
         besoin et votre budget — qu’il s’agisse d’une page vitrine rapide ou d’un
         site sur mesure complet. Vous pouvez consulter le détail sur ma page{" "}
-        <Link href="/offres">offres</Link>.
+        <Link href="/offres">offres</Link>, et ma façon de travailler sur la page{" "}
+        <Link href="/">création de site internet à Annecy</Link>.
       </p>
       <p>
         Alors, combien coûte un site vitrine à Annecy en 2026 ? De 900 € pour une
@@ -276,7 +277,7 @@ export const article: Article = {
   // décrédibilise les deux.
   // C'est `updatedAt` qui porte le lastmod du sitemap — sans ce bump, on demande
   // à Google de réindexer une page qu'on lui présente comme inchangée.
-  updatedAt: "2026-08-18",
+  updatedAt: "2026-12-01",
   author: "Adil",
   keywords: [
     "prix site vitrine Annecy",

@@ -59,7 +59,7 @@ export function CaseStudyPage({ slug, locale }: { slug: string; locale: Locale }
     "@type": "CreativeWork",
     name: project.title,
     about: project.category,
-    creator: { "@type": "Organization", name: "AKWebSolution", url: BASE_URL },
+    creator: { "@type": "Organization", name: "AKWebsolutions", url: BASE_URL },
     url,
     image: `${BASE_URL}${project.cover.src}`,
     description:

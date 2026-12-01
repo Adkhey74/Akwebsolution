@@ -86,7 +86,7 @@ export default async function ArticlePage({
     },
     publisher: {
       "@type": "Organization",
-      name: "AKWebSolution",
+      name: "AKWebsolutions",
       url: BASE_URL,
       logo: {
         "@type": "ImageObject",

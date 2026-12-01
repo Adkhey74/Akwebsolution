@@ -24,7 +24,7 @@ import type { Locale } from "./i18n/translations";
  *    `googleusercontent.com`, donc l'IP du visiteur transmise à un tiers.
  */
 
-/** Fiche Google Business d'AKWebSolution — donnée publique, pas un secret. */
+/** Fiche Google Business d'AKWebsolutions — donnée publique, pas un secret. */
 export const GOOGLE_PLACE_ID = "ChIJJyAus4Cbi0cRA6LlAnklpgY";
 
 /** Lien vers la fiche complète (format officiel de lien par Place ID). */

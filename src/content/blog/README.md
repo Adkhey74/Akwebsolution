@@ -33,7 +33,7 @@ export const article: Article = {
   slug: "combien-coute-site-vitrine-annecy-2026", // = nom du fichier, dans l'URL
   title: "Combien coûte un site vitrine à Annecy en 2026 ?", // H1
   excerpt: "Extrait affiché sur /blog (1–2 phrases).",
-  metaTitle: "Prix d'un site vitrine à Annecy en 2026", // <title> (suffixé « | AKWebSolution »)
+  metaTitle: "Prix d'un site vitrine à Annecy en 2026", // <title> (suffixé « | AKWebsolutions »)
   metaDescription: "Meta description unique, 150–160 caractères, avec les mots-clés.",
   publishedAt: "2026-01-15", // ← DATE DE PUBLICATION (calendrier éditorial)
   updatedAt: "2026-01-15",   // ← date de mise à jour (à modifier si tu édites l'article)

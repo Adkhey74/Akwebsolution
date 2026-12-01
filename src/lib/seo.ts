@@ -13,6 +13,7 @@
  */
 
 import type { Metadata } from "next";
+import { entryPrice, formatEuros } from "@/lib/offers";
 import type { Locale } from "@/lib/i18n/translations";
 import {
   BASE_URL,
@@ -60,7 +61,7 @@ const KEYWORDS: Record<Locale, string[]> = {
 type Seo = {
   title: string;
   /**
-   * Court-circuite le gabarit « %s | AKWebSolution » du layout. Utile pour
+   * Court-circuite le gabarit « %s | AKWebsolutions » du layout. Utile pour
    * l'accueil, dont le titre contient déjà le nom de la marque.
    */
   absoluteTitle?: boolean;
@@ -90,18 +91,18 @@ export const PAGES = {
   home: {
     path: "/",
     fr: {
-      title: "Création de sites web à Annecy | AKWebSolution",
+      // Le prix donne une raison concrète de cliquer. Dérivé d'offers.ts : il suit une hausse de tarif.
+      title: `Création de site internet à Annecy dès ${formatEuros(entryPrice)} € | AKWebsolutions`,
       absoluteTitle: true,
-      description:
-        "Développeur web freelance à Annecy (Haute-Savoie). Création de sites vitrines et sur mesure : design élégant, responsive, optimisé SEO. Tarifs transparents, livraison rapide. Devis gratuit.",
+      // 155 caractères au plus : au-delà, Google coupe.
+      description: `Votre site web sur mesure à Annecy, dès ${formatEuros(entryPrice)} € HT. Un seul interlocuteur, tarifs affichés, devis gratuit et réponse sous 24 h. Voir les offres.`,
       ogDescription:
         "Développeur web freelance à Annecy — sites vitrines et sur mesure. Design moderne, tarifs transparents, livraison rapide.",
     },
     en: {
-      title: "Freelance Web Developer in Annecy, France | AKWebSolution",
+      title: `Website Design in Annecy, France from €${formatEuros(entryPrice)} | AKWebsolutions`,
       absoluteTitle: true,
-      description:
-        "Freelance web developer based in Annecy (Haute-Savoie, France). Bespoke business websites: elegant design, responsive, SEO-ready. Transparent pricing, fast delivery, free quote.",
+      description: `Bespoke websites by a freelance developer in Annecy, France, from €${formatEuros(entryPrice)} excl. VAT. Published prices, free quote and a reply within 24 hours.`,
       ogDescription:
         "Freelance web developer in Annecy — bespoke business websites. Modern design, transparent pricing, fast delivery.",
     },
@@ -112,14 +113,14 @@ export const PAGES = {
     fr: {
       title: "Offres & Tarifs",
       description:
-        "Offres de création de site web AKWebSolution : Page Vitrine Rapide dès 900 €, Site Vitrine Complet dès 1 500 €, Site Pro dès 2 500 €. Ou en location à partir de 99 €/mois, tout compris. Tarifs transparents.",
+        "Offres de création de site web AKWebsolutions : Page Vitrine Rapide dès 900 €, Site Vitrine Complet dès 1 500 €, Site Pro dès 2 500 €. Ou en location à partir de 99 €/mois, tout compris. Tarifs transparents.",
       ogDescription:
         "Offres de création de site web avec tarifs transparents : à l'achat ou en location tout compris. Page vitrine, site vitrine complet, sur mesure. Livraison rapide.",
     },
     en: {
       title: "Pricing & Packages",
       description:
-        "AKWebSolution website packages: Single-Page Site from €900, Full Business Website from €1,500, Bespoke Pro Site from €2,500. Or rent from €99/month, all inclusive. Transparent pricing, no hidden fees.",
+        "AKWebsolutions website packages: Single-Page Site from €900, Full Business Website from €1,500, Bespoke Pro Site from €2,500. Or rent from €99/month, all inclusive. Transparent pricing, no hidden fees.",
       ogDescription:
         "Website packages with transparent pricing — buy outright or rent all-inclusive. Single-page, full business site, or fully bespoke. Fast delivery.",
     },
@@ -130,18 +131,18 @@ export const PAGES = {
     fr: {
       title: "Réalisations",
       description:
-        "Réalisations web d'AKWebSolution : sites vitrines, restaurants, e-commerce et créations sur mesure, par un développeur web freelance à Annecy.",
-      ogTitle: "Réalisations | AKWebSolution",
+        "Réalisations web d'AKWebsolutions : sites vitrines, restaurants, e-commerce et créations sur mesure, par un développeur web freelance à Annecy.",
+      ogTitle: "Réalisations | AKWebsolutions",
       ogDescription:
-        "Portfolio — sites vitrines, e-commerce et créations sur mesure réalisés par AKWebSolution.",
+        "Portfolio — sites vitrines, e-commerce et créations sur mesure réalisés par AKWebsolutions.",
     },
     en: {
       title: "Work",
       description:
-        "Selected work by AKWebSolution: business websites, restaurants, e-commerce and bespoke builds, by a freelance web developer based in Annecy, France.",
-      ogTitle: "Work | AKWebSolution",
+        "Selected work by AKWebsolutions: business websites, restaurants, e-commerce and bespoke builds, by a freelance web developer based in Annecy, France.",
+      ogTitle: "Work | AKWebsolutions",
       ogDescription:
-        "Portfolio — business websites, e-commerce and bespoke builds by AKWebSolution.",
+        "Portfolio — business websites, e-commerce and bespoke builds by AKWebsolutions.",
     },
   },
 
@@ -151,14 +152,14 @@ export const PAGES = {
       title: "À propos",
       description:
         "Adil Khadich — développeur web freelance à Annecy. Sites sur mesure, élégants et performants pour les indépendants et les petites entreprises.",
-      ogTitle: "À propos | AKWebSolution",
+      ogTitle: "À propos | AKWebsolutions",
       ogDescription: "Qui suis-je — développeur web freelance, sites sur mesure.",
     },
     en: {
       title: "About",
       description:
         "Adil Khadich — freelance web developer in Annecy, France. Bespoke, elegant and fast websites for independents and small businesses.",
-      ogTitle: "About | AKWebSolution",
+      ogTitle: "About | AKWebsolutions",
       ogDescription: "Who I am — freelance web developer, bespoke websites.",
     },
   },
@@ -169,7 +170,7 @@ export const PAGES = {
       title: "Contact — Devis gratuit sous 24 h",
       description:
         "Parlons de votre projet de site web. Réponse sous 24 h, devis gratuit et sans engagement. Développeur web freelance à Annecy (Haute-Savoie), par email, téléphone ou WhatsApp.",
-      ogTitle: "Contact | AKWebSolution",
+      ogTitle: "Contact | AKWebsolutions",
       ogDescription:
         "Parlons de votre projet de site web — réponse sous 24 h, devis gratuit et sans engagement.",
     },
@@ -177,7 +178,7 @@ export const PAGES = {
       title: "Contact — Free quote within 24 h",
       description:
         "Let's talk about your website project. Reply within 24 hours, free quote, no commitment. Freelance web developer in Annecy, France — by email, phone or WhatsApp.",
-      ogTitle: "Contact | AKWebSolution",
+      ogTitle: "Contact | AKWebsolutions",
       ogDescription:
         "Let's talk about your website project — reply within 24 hours, free quote, no commitment.",
     },
@@ -191,7 +192,7 @@ export const PAGES = {
       title: "Blog",
       description:
         "Conseils et guides sur la création de sites web, le SEO et la performance, par un développeur web freelance à Annecy (Haute-Savoie).",
-      ogTitle: "Blog | AKWebSolution",
+      ogTitle: "Blog | AKWebsolutions",
       ogDescription:
         "Conseils et guides sur la création de sites web, le SEO et la performance — développeur web freelance à Annecy.",
     },
@@ -202,7 +203,7 @@ export const PAGES = {
     fr: {
       title: "Mentions légales",
       description:
-        "Mentions légales du site AKWebSolution — informations sur l'éditeur, l'hébergeur et les conditions d'utilisation.",
+        "Mentions légales du site AKWebsolutions — informations sur l'éditeur, l'hébergeur et les conditions d'utilisation.",
     },
   },
 
@@ -211,7 +212,7 @@ export const PAGES = {
     fr: {
       title: "Politique de confidentialité",
       description:
-        "Politique de confidentialité d'AKWebSolution — comment vos données personnelles sont collectées, utilisées et protégées, conformément au RGPD.",
+        "Politique de confidentialité d'AKWebsolutions — comment vos données personnelles sont collectées, utilisées et protégées, conformément au RGPD.",
     },
   },
 
@@ -226,7 +227,7 @@ export const PAGES = {
       title: "Refonte de site web à Annecy et en Haute-Savoie",
       description:
         "Votre site est lent, daté ou illisible sur téléphone ? Refonte complète à partir de 1 500 €, sans perdre votre référencement Google. Développeur web freelance à Annecy.",
-      ogTitle: "Refonte de site web | AKWebSolution",
+      ogTitle: "Refonte de site web | AKWebsolutions",
       ogDescription:
         "Refonte de site web à Annecy — plus rapide, lisible sur téléphone, sans perdre votre référencement.",
     },
@@ -238,7 +239,7 @@ export const PAGES = {
       title: "Création de site web pour restaurant à Annecy",
       description:
         "Site web pour restaurant à Annecy : carte à jour, horaires, réservation et fiche Google Business. À partir de 900 €, livré en 5 à 7 jours. Version anglaise disponible.",
-      ogTitle: "Site web pour restaurant à Annecy | AKWebSolution",
+      ogTitle: "Site web pour restaurant à Annecy | AKWebsolutions",
       ogDescription:
         "Carte, horaires, réservation et fiche Google — un site de restaurant qui remplit la salle.",
     },
@@ -250,7 +251,7 @@ export const PAGES = {
       title: "Création de site web pour artisan à Annecy",
       description:
         "Site web pour artisan et TPE à Annecy : être trouvé sur Google quand on cherche votre métier près de chez vous. À partir de 900 €, ou 99 €/mois en location.",
-      ogTitle: "Site web pour artisan à Annecy | AKWebSolution",
+      ogTitle: "Site web pour artisan à Annecy | AKWebsolutions",
       ogDescription:
         "Être trouvé sur Google quand un client cherche votre métier à Annecy — à partir de 900 €.",
     },
@@ -281,7 +282,7 @@ export function pageMetadata(key: PageKey, locale: Locale): Metadata {
   const seo: Seo = (locale === "en" ? page.en : page.fr) ?? page.fr;
 
   const alternates = buildAlternates(locale, page.path, pageLocales(key));
-  const fullTitle = seo.absoluteTitle ? seo.title : `${seo.title} | AKWebSolution`;
+  const fullTitle = seo.absoluteTitle ? seo.title : `${seo.title} | AKWebsolutions`;
 
   return {
     title: seo.absoluteTitle ? { absolute: seo.title } : seo.title,
@@ -291,7 +292,7 @@ export function pageMetadata(key: PageKey, locale: Locale): Metadata {
       type: "website",
       locale: OG_LOCALE[locale],
       url: alternates.canonical,
-      siteName: "AKWebSolution",
+      siteName: "AKWebsolutions",
       title: seo.ogTitle ?? fullTitle,
       description: seo.ogDescription ?? seo.description,
       images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: fullTitle }],
@@ -312,7 +313,7 @@ export function noindexPageMetadata(key: PageKey, locale: Locale): Metadata {
  *
  * Les valeurs par défaut sont celles de l'accueil, mais le titre y devient un
  * gabarit : une page qui annonce `title: "Offres & Tarifs"` sort
- * « Offres & Tarifs | AKWebSolution » sans avoir à répéter la marque.
+ * « Offres & Tarifs | AKWebsolutions » sans avoir à répéter la marque.
  */
 export function rootMetadata(locale: Locale): Metadata {
   const home: PageSeo = PAGES.home;
@@ -323,13 +324,13 @@ export function rootMetadata(locale: Locale): Metadata {
     metadataBase: new URL(BASE_URL),
     title: {
       default: seo.title,
-      template: "%s | AKWebSolution",
+      template: "%s | AKWebsolutions",
     },
     description: seo.description,
     keywords: KEYWORDS[locale],
-    authors: [{ name: "AKWebSolution", url: BASE_URL }],
-    creator: "AKWebSolution",
-    publisher: "AKWebSolution",
+    authors: [{ name: "AKWebsolutions", url: BASE_URL }],
+    creator: "AKWebsolutions",
+    publisher: "AKWebsolutions",
     robots: {
       index: true,
       follow: true,
@@ -346,7 +347,7 @@ export function rootMetadata(locale: Locale): Metadata {
       type: "website",
       locale: OG_LOCALE[locale],
       url: alternates.canonical,
-      siteName: "AKWebSolution",
+      siteName: "AKWebsolutions",
       title: seo.title,
       description: seo.ogDescription ?? seo.description,
       images: [
@@ -356,8 +357,8 @@ export function rootMetadata(locale: Locale): Metadata {
           height: 630,
           alt:
             locale === "en"
-              ? "AKWebSolution — Bespoke website design"
-              : "AKWebSolution — Création de sites web sur mesure",
+              ? "AKWebsolutions — Bespoke website design"
+              : "AKWebsolutions — Création de sites web sur mesure",
         },
       ],
     },

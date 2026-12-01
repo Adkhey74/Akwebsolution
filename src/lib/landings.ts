@@ -20,11 +20,13 @@
  */
 
 import type { PageKey } from "@/lib/seo";
+import { entryPrice, formatEuros, hosting } from "@/lib/offers";
 
 export type LandingSection = {
   title: string;
   body?: string;
   bullets?: string[];
+  link?: { href: string; label: string };
 };
 
 export type Landing = {
@@ -41,6 +43,8 @@ export type Landing = {
   sections: LandingSection[];
   /** Alimente aussi le JSON-LD `FAQPage` — d'où l'écriture en questions réelles. */
   faq: { q: string; a: string }[];
+  /** Phrase de renvoi vers l'accueil, qui porte les requêtes générales. */
+  homeLink?: { before: string; anchor: string; after: string };
   ctaTitle: string;
   ctaBody: string;
 };
@@ -183,6 +187,21 @@ export const landings: Landing[] = [
       "Vous travaillez par le bouche-à-oreille et ça marche. Le problème, c'est tous ceux qui ne vous connaissent pas encore et qui tapent votre métier suivi d'« Annecy » dans Google. S'ils ne vous trouvent pas, ils appellent quelqu'un d'autre — et vous ne saurez jamais que l'appel a existé.",
     sections: [
       {
+        // Métiers retenus : ceux pour lesquels Google suggère « (création) site
+        // internet + métier » (relevé le 01/12/2026). Ce sont des publics, pas
+        // des références clients.
+        title: "Pour quels artisans ?",
+        body: "Un site internet pour artisan ne se construit pas pareil selon le métier. Ce qui compte, pour chacun :",
+        bullets: [
+          "Plombier, chauffagiste, électricien : le numéro en un geste, et le dépannage séparé des chantiers programmés",
+          "Peintre en bâtiment, carreleur : des photos de chantiers et une page par prestation",
+          "Menuisier, maçon, couvreur : vos réalisations, la zone couverte et une demande de devis simple",
+          "Paysagiste : la création et l'entretien présentés séparément",
+          "Taxi, garage : les prestations, les horaires et l'appel direct",
+          "Votre métier n'est pas dans la liste ? La méthode est la même, on part de vos prestations",
+        ],
+      },
+      {
         title: "Être trouvé sur son métier et sa ville",
         body: "C'est tout l'enjeu, et ce n'est pas le même travail que d'avoir « un site ». Une page qui parle de vous en général ne se positionne sur rien. Une page par prestation, avec la zone couverte et des mots que les clients emploient vraiment, se positionne sur chacune.",
         bullets: [
@@ -201,11 +220,30 @@ export const landings: Landing[] = [
         body: "C'est ce qui convainc, plus que n'importe quel texte. Des photos prises au téléphone suffisent — je m'occupe du cadrage et du poids des images. Si vous n'en avez pas encore, on démarre sans et on les ajoute ensuite.",
       },
       {
+        // Cité avec l'accord du client (donné le 01/12/2026).
+        title: "Exemple de réalisation : HernTaxi, artisan taxi en Savoie",
+        body: "Un site de plusieurs pages, avec une page par prestation : taxi aéroport, transferts vers les stations de ski, transport conventionné CPAM. Le principe est le même pour votre métier : chaque service a sa page, pour être trouvé sur la bonne recherche.",
+        link: { href: "/projets/herntaxi", label: "Voir la réalisation HernTaxi" },
+      },
+      {
+        title: "Où j'interviens",
+        body: "Je suis basé à Annecy. J'interviens dans toute la commune (Annecy-le-Vieux, Cran-Gevrier, Meythet, Pringy, Seynod), en Haute-Savoie, et à distance partout en France. Votre site, lui, vise les communes que vous desservez, pas les miennes.",
+      },
+      {
+        title: "Qui fait votre site ?",
+        body: "Je m'appelle Adil, je suis développeur web freelance à Annecy. Vous n'avez qu'un seul interlocuteur : je cadre, je conçois, je mets en ligne et je réponds sous 24 h. Chaque site est fait sur mesure, sans modèle tout prêt.",
+        link: { href: "/a-propos", label: "En savoir plus sur moi" },
+      },
+      {
         title: "Sans avancer 900 € d'un coup",
         body: "La location existe pour ça : 250 € de mise en route puis 99 €/mois tout compris — hébergement, nom de domaine, maintenance et vos petites modifications — avec douze mois d'engagement, puis sans engagement, résiliable avec un mois de préavis. À noter, et c'est important : en location le site reste ma propriété. Vous pouvez le racheter à partir du douzième mois pour 650 €. À l'achat, il est à vous dès la livraison.",
       },
     ],
     faq: [
+      {
+        q: "Quel est le prix d'un site internet pour artisan ?",
+        a: `À partir de ${formatEuros(entryPrice)} € HT pour une page, plus l'hébergement et le nom de domaine : ${formatEuros(hosting.yearly)} € HT par an, dus dès la mise en ligne. Les tarifs complets sont publics sur la page Tarifs, et le devis est gratuit.`,
+      },
       {
         q: "Je n'ai pas de logo, ni de photos. C'est bloquant ?",
         a: "Non. On part de ce que vous avez, même si c'est peu : le design s'appuie sur vos couleurs et vos matières. Les photos peuvent s'ajouter après la mise en ligne, c'est prévu dans les retouches.",
@@ -223,6 +261,11 @@ export const landings: Landing[] = [
         a: "Vous m'écrivez, je le fais. C'est ce que couvre la maintenance : 90 €/mois sans engagement, ou 70 €/mois sur un an, avec deux heures de modifications par mois incluses.",
       },
     ],
+    homeLink: {
+      before: "Vous n'êtes pas artisan ? Voyez la page générale sur la ",
+      anchor: "création de site internet à Annecy",
+      after: ".",
+    },
     ctaTitle: "Vos futurs clients vous cherchent déjà",
     ctaBody:
       "Dites-moi votre métier et les communes que vous couvrez. Je vous dis sur quelles recherches il est réaliste de vous positionner. Réponse sous 24 h, sans engagement.",

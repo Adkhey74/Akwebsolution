@@ -10,7 +10,10 @@ export default function robots(): MetadataRoute.Robots {
         // anglaise. Les hreflang de chaque page disent à Google que ce n'est pas
         // du contenu dupliqué, mais une traduction.
         allow: "/",
-        disallow: ["/api/", "/_next/"],
+        // `/_next/` ne doit PAS être bloqué : il contient le CSS, le JavaScript
+        // et les images optimisées. Google a besoin de les charger pour voir la
+        // page comme un visiteur.
+        disallow: ["/api/"],
       },
     ],
     sitemap: `${BASE_URL}/sitemap.xml`,

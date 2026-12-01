@@ -255,7 +255,9 @@ function Content() {
         <Link href="/blog/combien-coute-site-vitrine-annecy-2026">
           combien coûte un site vitrine à Annecy en 2026
         </Link>
-        . Réponse sous 24 h, sans engagement.
+        . Pour un projet local, tout part de la page{" "}
+        <Link href="/">création de sites web sur mesure à Annecy</Link>. Réponse
+        sous 24 h, sans engagement.
       </p>
     </>
   );
@@ -270,7 +272,7 @@ export const article: Article = {
   metaDescription:
     "Combien de temps faut-il pour créer un site internet ? Délais réels par type de site, causes de retard et rétroplanning, par un développeur freelance à Annecy.",
   publishedAt: "2026-07-31",
-  updatedAt: "2026-07-31",
+  updatedAt: "2026-12-01",
   author: "Adil",
   keywords: [
     "combien de temps pour créer un site internet",

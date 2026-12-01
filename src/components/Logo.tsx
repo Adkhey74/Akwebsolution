@@ -29,11 +29,11 @@ export function Logo({ variant = "default", className = "", onNavigate }: LogoPr
         onNavigate?.();
       }}
       className={`block transition-opacity hover:opacity-85 ${className}`}
-      aria-label="AKWebSolution - Accueil"
+      aria-label="AKWebsolutions - Accueil"
     >
       <Image
         src={LOGO_SRC}
-        alt="AK Web Solutions"
+        alt="AKWebsolutions"
         width={isCompact ? 200 : 280}
         height={isCompact ? 62 : 88}
         className={`object-contain ${isCompact ? "h-full max-h-full w-auto max-w-full" : "h-auto w-auto"}`}

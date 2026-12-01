@@ -24,7 +24,7 @@ export type Article = {
   slug: string;
   title: string; // H1 de l'article
   excerpt: string; // extrait affiché dans la liste /blog
-  metaTitle?: string; // <title> SEO (défaut : title). Suffixé "| AKWebSolution".
+  metaTitle?: string; // <title> SEO (défaut : title). Suffixé "| AKWebsolutions".
   metaDescription: string; // meta description unique (150–160 caractères)
   publishedAt: string; // "AAAA-MM-JJ" — date de publication (modifiable)
   updatedAt?: string; // "AAAA-MM-JJ" — date de mise à jour (défaut : publishedAt)

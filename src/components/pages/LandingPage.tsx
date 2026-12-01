@@ -98,8 +98,33 @@ export function LandingPage({ landing }: { landing: Landing }) {
                     ))}
                   </ul>
                 )}
+
+                {section.link && (
+                  <p className="mt-4">
+                    <Link
+                      href={section.link.href}
+                      className="inline-flex items-center gap-2 text-[0.9375rem] text-[var(--foreground)] underline underline-offset-4 transition-colors hover:text-[var(--accent)]"
+                    >
+                      {section.link.label}
+                      <ArrowRight size={15} strokeWidth={2.25} aria-hidden="true" />
+                    </Link>
+                  </p>
+                )}
               </article>
             ))}
+
+            {landing.homeLink && (
+              <p className="text-[0.9375rem] leading-[1.8] text-[var(--muted)] md:text-[1rem]">
+                {landing.homeLink.before}
+                <Link
+                  href="/"
+                  className="text-[var(--foreground)] underline underline-offset-4 transition-colors hover:text-[var(--accent)]"
+                >
+                  {landing.homeLink.anchor}
+                </Link>
+                {landing.homeLink.after}
+              </p>
+            )}
           </div>
         </section>
 

@@ -50,7 +50,7 @@ export type Rental = {
    * Rachat, en euros HT, **à partir du terme de la durée d'engagement**.
    *
    * En location, le site n'appartient jamais au client : il reste la propriété
-   * d'AKWebSolution. Le racheter est la seule façon dont la propriété change de
+   * d'AKWebsolutions. Le racheter est la seule façon dont la propriété change de
    * mains — il n'y a pas de transfert automatique, et pas de rachat anticipé.
    *
    * Le montant est resté le même quand l'engagement est passé de 24 à 12 mois :

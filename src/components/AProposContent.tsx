@@ -84,7 +84,7 @@ export function AProposContent() {
               <span className="font-display italic font-semibold">{t("aboutPage.titleAccent")}</span>
             </h1>
             <p className="mt-5 text-[0.9375rem] leading-[1.8] text-[var(--muted)] break-words">
-              {t("aboutPage.p1Intro")} <strong className="font-semibold text-[var(--foreground)]">Adil</strong>, {t("aboutPage.p1")} <strong className="font-semibold text-[var(--foreground)]">AKWebSolution</strong>{t("aboutPage.p1End")}
+              {t("aboutPage.p1Intro")} <strong className="font-semibold text-[var(--foreground)]">Adil</strong>, {t("aboutPage.p1")} <strong className="font-semibold text-[var(--foreground)]">AKWebsolutions</strong>{t("aboutPage.p1End")}
             </p>
             <p className="mt-4 text-[0.9375rem] leading-[1.8] text-[var(--muted)]">
               {t("aboutPage.p2")}

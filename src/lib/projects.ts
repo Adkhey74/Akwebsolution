@@ -65,45 +65,45 @@ export const projects: CaseStudy[] = [
     ],
     metaTitle: "Étude de cas : site vitrine premium — Orbit Group",
     metaDescription:
-      "Création d'un site vitrine premium et confidentiel pour Orbit Group, partenaire de sécurité et de mobilité de dirigeants : design sombre haut de gamme, couverture internationale. Étude de cas AKWebSolution.",
+      "Création d'un site vitrine premium et confidentiel pour Orbit Group, partenaire de sécurité et de mobilité de dirigeants : design sombre haut de gamme, couverture internationale. Étude de cas AKWebsolutions.",
   },
   {
     slug: "kabuki",
     title: "Kabuki",
-    client: "Kabuki — Restaurant japonais",
-    category: "Site vitrine",
+    client: "Kabuki — démonstration, restaurant japonais",
+    category: "Site de démonstration",
     sector: "Restauration",
     year: "2025",
     location: "France",
     url: "https://kabuki.akwebsolutions.fr/",
     summary:
-      "Site vitrine pour un restaurant japonais : une carte appétissante, les incontournables mis en avant et la réservation en ligne, le tout dans une ambiance élégante et responsive.",
+      "Site de démonstration pour un restaurant japonais : une carte appétissante, les incontournables mis en avant et un formulaire de réservation factice, dans une ambiance élégante et responsive.",
     challenge:
-      "Le restaurant n'avait pas de présence en ligne à la hauteur de sa cuisine. Il fallait un site qui donne envie dès la première seconde, présente clairement le menu, mette en avant les plats signatures et permette de réserver sans friction — accessible aussi bien sur mobile qu'en salle.",
+      "Kabuki est une démonstration, pas un site livré à un restaurant. L'exercice : un site qui donne envie dès la première seconde, présente clairement la carte et met en avant les plats signatures, sur mobile comme sur ordinateur.",
     solution: [
-      "Design sur mesure, sombre et raffiné, qui reflète l'ambiance du restaurant.",
+      "Design sur mesure, sombre et raffiné, dans l'esprit d'un restaurant japonais.",
       "Page menu structurée et lisible, avec les incontournables mis en avant.",
-      "Réservation en ligne intégrée directement dans le parcours.",
+      "Formulaire de réservation de démonstration : aucune réservation n'est enregistrée.",
       "100 % responsive — pensé mobile d'abord, car la majorité des recherches restaurant se font sur téléphone.",
-      "Bases SEO local pour être trouvé sur « restaurant japonais » dans sa zone.",
+      "Allergènes et noms japonais affichés plat par plat.",
     ],
     results: [
-      "Une vitrine en ligne professionnelle, à l'image de la cuisine.",
-      "Réservation en ligne disponible 24h/24.",
-      "Site rapide, visible sur Google dès le lancement.",
+      "Un exemple concret de ce qu'un restaurant peut avoir.",
+      "Une carte complète, filtrable par catégorie.",
+      "Une démonstration consultable en ligne, signalée comme telle.",
     ],
-    tags: ["Restaurant", "Site vitrine", "Réservation", "Menu"],
+    tags: ["Démonstration", "Restaurant", "Menu"],
     techs: ["Next.js", "React", "Tailwind CSS"],
     cover: { src: "/images/Kabuki/Acceuil.webp", alt: "Kabuki — page d'accueil du site" },
     images: [
       { src: "/images/Kabuki/Acceuil.webp", alt: "Kabuki — page d'accueil" },
       { src: "/images/Kabuki/Menu.png", alt: "Kabuki — le menu" },
       { src: "/images/Kabuki/incontournable.png", alt: "Kabuki — les incontournables" },
-      { src: "/images/Kabuki/réservation.png", alt: "Kabuki — réservation en ligne" },
+      { src: "/images/Kabuki/réservation.png", alt: "Kabuki — formulaire de démonstration" },
     ],
-    metaTitle: "Étude de cas : site vitrine pour restaurant — Kabuki",
+    metaTitle: "Site de démonstration pour restaurant — Kabuki",
     metaDescription:
-      "Création d'un site vitrine pour un restaurant japonais : menu, réservation en ligne, design élégant et responsive. Étude de cas AKWebSolution.",
+      "Kabuki, site de démonstration pour un restaurant japonais : carte, plats signatures, design élégant et responsive. Réalisé par AKWebsolutions.",
   },
   {
     slug: "herntaxi",
@@ -141,7 +141,7 @@ export const projects: CaseStudy[] = [
     ],
     metaTitle: "Étude de cas : site vitrine pour société de taxi — HernTaxi",
     metaDescription:
-      "Création d'un site vitrine multi-pages pour une société de taxi en Savoie : pages services, SEO local, réservation. Étude de cas AKWebSolution.",
+      "Création d'un site vitrine multi-pages pour une société de taxi en Savoie : pages services, SEO local, réservation. Étude de cas AKWebsolutions.",
   },
   {
     slug: "thermochrono",
@@ -183,7 +183,7 @@ export const projects: CaseStudy[] = [
     ],
     metaTitle: "Étude de cas : site e-commerce — ThermoChrono",
     metaDescription:
-      "Création d'une boutique e-commerce : catalogue, panier, paiement sécurisé, design responsive. Étude de cas AKWebSolution.",
+      "Création d'une boutique e-commerce : catalogue, panier, paiement sécurisé, design responsive. Étude de cas AKWebsolutions.",
   },
 ];
 

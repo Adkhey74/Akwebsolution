@@ -117,7 +117,7 @@ export default function TrustHero() {
                 <div className="relative aspect-[16/10] w-full">
                   <Image
                     src="/images/OrbitGroup/hero.webp"
-                    alt="Site Orbit Group réalisé par AKWebSolution"
+                    alt="Site Orbit Group réalisé par AKWebsolutions"
                     fill
                     priority
                     className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"

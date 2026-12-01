@@ -32,7 +32,7 @@ function emailWrapper(content: string) {
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="supported-color-schemes" content="dark">
-  <title>AKWebSolution</title>
+  <title>AKWebsolutions</title>
 </head>
 <body bgcolor="${BG}" style="margin:0;padding:0;background-color:${BG};font-family:'Segoe UI',system-ui,-apple-system,sans-serif;">
   <table width="100%" cellpadding="0" cellspacing="0" bgcolor="${BG}" style="background-color:${BG};padding:48px 20px;">
@@ -42,7 +42,7 @@ function emailWrapper(content: string) {
         <!-- Logo -->
         <tr><td style="padding-bottom:28px;text-align:left;" bgcolor="${BG}" align="left">
           <a href="${SITE_URL}" style="text-decoration:none;display:inline-block;">
-            <img src="${LOGO_URL}" alt="AKWebSolution" width="180" height="56" style="display:block;max-width:180px;height:auto;border:0;outline:none;" />
+            <img src="${LOGO_URL}" alt="AKWebsolutions" width="180" height="56" style="display:block;max-width:180px;height:auto;border:0;outline:none;" />
           </a>
         </td></tr>
 
@@ -54,7 +54,7 @@ function emailWrapper(content: string) {
         <!-- Footer -->
         <tr><td style="padding-top:32px;text-align:center;" bgcolor="${BG}">
           <p style="margin:0;font-size:11px;color:${EMAIL.mutedDim};letter-spacing:0.08em;">
-            AKWebSolution &nbsp;·&nbsp;
+            AKWebsolutions &nbsp;·&nbsp;
             <a href="mailto:contact@akwebsolutions.fr" style="color:${EMAIL.muted};text-decoration:none;">contact@akwebsolutions.fr</a>
             &nbsp;·&nbsp;
             <a href="https://akwebsolutions.fr" style="color:${EMAIL.muted};text-decoration:none;">akwebsolutions.fr</a>
@@ -218,7 +218,7 @@ export async function POST(req: NextRequest) {
 
     // 1. Notification interne → Adil
     const res = await sendEmail(apiKey, {
-      sender:  { name: "AKWebSolution - Contact", email: "contact@akwebsolutions.fr" },
+      sender:  { name: "AKWebsolutions - Contact", email: "contact@akwebsolutions.fr" },
       to:      [{ email: "adil.khadich@gmail.com", name: "Adil" }],
       replyTo: { email, name },
       subject: `Nouveau message de ${name}${projectType ? ` — ${projectType}` : ""}${
@@ -234,9 +234,9 @@ export async function POST(req: NextRequest) {
 
     // 2. Confirmation → visiteur
     await sendEmail(apiKey, {
-      sender:  { name: "AKWebSolution", email: "contact@akwebsolutions.fr" },
+      sender:  { name: "AKWebsolutions", email: "contact@akwebsolutions.fr" },
       to:      [{ email, name }],
-      subject: "Votre message a bien été reçu — AKWebSolution",
+      subject: "Votre message a bien été reçu — AKWebsolutions",
       htmlContent: confirmHtml(name, projectType, mode, message),
     });
 

@@ -331,7 +331,10 @@ function Content() {
         jour et modifiable en une journée appelle un indépendant.
       </p>
       <p>
-        Si vous en êtes là, vous trouverez mes tarifs — publics — sur ma page{" "}
+        C’est ce que je propose :{" "}
+        <Link href="/">la création de votre site internet à Annecy</Link>, avec
+        un seul interlocuteur du début à la fin. Si vous en êtes là, vous
+        trouverez mes tarifs — publics — sur ma page{" "}
         <Link href="/offres">offres</Link>, des sites livrés et en ligne dans
         mes <Link href="/projets">réalisations</Link>, et les délais réels dans
         l’article{" "}
@@ -355,7 +358,7 @@ export const article: Article = {
   metaDescription:
     "Freelance ou agence web à Annecy ? Les différences réelles, les budgets pratiqués et les 7 questions à poser avant de confier son site à un prestataire.",
   publishedAt: "2026-08-18",
-  updatedAt: "2026-08-18",
+  updatedAt: "2026-12-01",
   author: "Adil",
   keywords: [
     "freelance ou agence web",
