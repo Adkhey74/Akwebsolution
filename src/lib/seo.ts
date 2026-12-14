@@ -216,6 +216,16 @@ export const PAGES = {
     },
   },
 
+  // Application iPhone AKRO : page exigée par l'App Store, hors navigation.
+  akroPrivacy: {
+    path: "/akro/confidentialite",
+    fr: {
+      title: "AKRO : politique de confidentialité",
+      description:
+        "Politique de confidentialité de l'application iPhone AKRO : données enregistrées sur l'appareil, Apple Santé, codes-barres et suppression.",
+    },
+  },
+
   // ── Pages d'intention locale (françaises uniquement) ────────────────────
   // Elles visent des requêtes que l'accueil ne peut pas viser sans se
   // cannibaliser : une refonte et un secteur d'activité précis ne se cherchent
